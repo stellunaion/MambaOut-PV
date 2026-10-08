@@ -1,0 +1,15 @@
+{
+ "procedure": "Raw Grounding DINO + SAM masks regularised by one label-independent rule (regularise_masks.py: speck removal, hole filling, per-component convex hull); every test-set mask then inspected on contact sheets (masks/qc_reg/).",
+ "reviewer": "reviewer A; confirmed by one of the authors on 2026-10-08",
+ "excluded_from_mask_metrics": {
+  "Snow-Covered/Snow (86).jpg": "snow-buried panel rows not detected; only the exposed top strip is masked",
+  "Snow-Covered/Snow (58).jpg": "background panel rows under snow not detected",
+  "Dusty/Dust (6).jpg": "a corrugated roof section detected as a second panel"
+ },
+ "accepted": 128,
+ "author_confirmation": {
+  "date": "2026-10-08",
+  "scope": "all 131 regularised masks on the contact sheets in masks/qc_reg/",
+  "result": "agrees with all accepted masks and with the three exclusions"
+ }
+}

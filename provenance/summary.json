@@ -1,0 +1,107 @@
+{
+  "handcollected": {
+    "n_files": 2664,
+    "n_unique": 2663,
+    "exact_pct": 0.0,
+    "desc_pct": 26.2485918137439,
+    "emb_pct_090": 63.049192639879834,
+    "union_flag_by_threshold": {
+      "0.8": 0.8531731130304169,
+      "0.85": 0.7803229440480661,
+      "0.9": 0.6304919263987984,
+      "0.95": 0.36913255726624106,
+      "0.99": 0.2658655651520841
+    },
+    "survivors_by_threshold": {
+      "0.8": {
+        "Bird-drop": 0,
+        "Clean": 241,
+        "Dusty": 119,
+        "Electrical-damage": 5,
+        "Physical-Damage": 6,
+        "Snow-Covered": 20
+      },
+      "0.85": {
+        "Bird-drop": 0,
+        "Clean": 363,
+        "Dusty": 182,
+        "Electrical-damage": 5,
+        "Physical-Damage": 8,
+        "Snow-Covered": 27
+      },
+      "0.9": {
+        "Bird-drop": 2,
+        "Clean": 601,
+        "Dusty": 326,
+        "Electrical-damage": 5,
+        "Physical-Damage": 13,
+        "Snow-Covered": 37
+      }
+    },
+    "median_nn": 0.929329514503479
+  },
+  "pvsdl": {
+    "n_files": 1096,
+    "n_unique": 1094,
+    "exact_pct": 0.0,
+    "desc_pct": 10.968921389396709,
+    "emb_pct_090": 53.016453382084094,
+    "union_flag_by_threshold": {
+      "0.8": 0.8107861060329068,
+      "0.85": 0.7111517367458866,
+      "0.9": 0.5301645338208409,
+      "0.95": 0.24680073126142596,
+      "0.99": 0.14076782449725778
+    },
+    "survivors_by_threshold": {
+      "0.8": {
+        "Clean": 163,
+        "Soiled": 44
+      },
+      "0.85": {
+        "Clean": 243,
+        "Soiled": 73
+      },
+      "0.9": {
+        "Clean": 390,
+        "Soiled": 124
+      }
+    },
+    "median_nn": 0.907650887966156
+  },
+  "solarfcd": {
+    "n_files": 5091,
+    "n_unique": 686,
+    "exact_pct": 30.32069970845481,
+    "desc_pct": 31.63265306122449,
+    "emb_pct_090": 63.11953352769679,
+    "union_flag_by_threshold": {
+      "0.8": 0.8556851311953353,
+      "0.85": 0.7842565597667639,
+      "0.9": 0.6311953352769679,
+      "0.95": 0.42128279883381925,
+      "0.99": 0.3206997084548105
+    },
+    "survivors_by_threshold": {
+      "0.8": {
+        "Electrical_Fault": 19,
+        "Healthy": 46,
+        "Structural_Fault": 0,
+        "Surface_Obstruction": 34
+      },
+      "0.85": {
+        "Electrical_Fault": 22,
+        "Healthy": 72,
+        "Structural_Fault": 1,
+        "Surface_Obstruction": 53
+      },
+      "0.9": {
+        "Electrical_Fault": 28,
+        "Healthy": 131,
+        "Structural_Fault": 1,
+        "Surface_Obstruction": 93
+      }
+    },
+    "median_nn": 0.9329996109008789
+  }
+}
